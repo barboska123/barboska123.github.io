@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35580609/README.md)
 # Облако без тумана
 
 **Работающий сайт:** https://barboska123.github.io/DimacssPeredelka/index.html
