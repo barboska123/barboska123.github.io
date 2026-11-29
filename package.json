@@ -4,9 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "codegen": "panda codegen",
     "build:css": "panda cssgen",
     "build:pages": "node scripts/build-pages.mjs",
-    "build": "panda cssgen && node scripts/build-pages.mjs",
+    "build": "panda codegen && panda cssgen && node scripts/build-pages.mjs",
     "dev": "vite --host 0.0.0.0"
   },
   "devDependencies": {
