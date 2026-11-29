@@ -1580,19 +1580,19 @@ const tokens = {
     "variable": "var(--colors-slate-950)"
   },
   "colors.ink": {
-    "value": "#182322",
+    "value": "#e7edf2",
     "variable": "var(--colors-ink)"
   },
   "colors.muted": {
-    "value": "#62716e",
+    "value": "#9ba9b5",
     "variable": "var(--colors-muted)"
   },
   "colors.paper": {
-    "value": "#f5f7f3",
+    "value": "#11171d",
     "variable": "var(--colors-paper)"
   },
   "colors.line": {
-    "value": "#dce3dc",
+    "value": "#303b45",
     "variable": "var(--colors-line)"
   },
   "colors.green.50": {
@@ -1640,15 +1640,15 @@ const tokens = {
     "variable": "var(--colors-green-950)"
   },
   "colors.green": {
-    "value": "#176b55",
+    "value": "#68b7a1",
     "variable": "var(--colors-green)"
   },
   "colors.mint": {
-    "value": "#d9eee3",
+    "value": "#20332f",
     "variable": "var(--colors-mint)"
   },
   "colors.coral": {
-    "value": "#e4775c",
+    "value": "#f09b83",
     "variable": "var(--colors-coral)"
   },
   "colors.yellow.50": {
@@ -1712,11 +1712,11 @@ const tokens = {
     "variable": "var(--fonts-mono)"
   },
   "fonts.body": {
-    "value": "Inter, ui-sans-serif, system-ui, sans-serif",
+    "value": "Manrope, ui-sans-serif, system-ui, sans-serif",
     "variable": "var(--fonts-body)"
   },
   "fonts.heading": {
-    "value": "Inter, ui-sans-serif, system-ui, sans-serif",
+    "value": "Manrope, ui-sans-serif, system-ui, sans-serif",
     "variable": "var(--fonts-heading)"
   },
   "breakpoints.sm": {
