@@ -719,31 +719,170 @@
     display: grid;
 }
 
-  .gap_3 {
-    gap: var(--spacing-3);
+  .gap_8 {
+    gap: var(--spacing-8);
 }
 
-  .p_6 {
-    padding: var(--spacing-6);
+  .pos_static {
+    position: static;
 }
 
-  .bg_white {
-    background: var(--colors-white);
+  .p_5_0_0 {
+    padding: 5 0 0;
+}
+
+  .bd-l_0 {
+    border-left: 0;
+}
+
+  .bd-t_1px_solid {
+    border-top: 1px solid;
+}
+
+  .gap_4 {
+    gap: var(--spacing-4);
+}
+
+  .p_5 {
+    padding: var(--spacing-5);
 }
 
   .bd_1px_solid {
     border: 1px solid;
 }
 
-  .bdr_md {
-    border-radius: var(--radii-md);
+  .bg_white {
+    background: var(--colors-white);
 }
 
   .c_ink {
     color: var(--colors-ink);
 }
 
+  .min-h_10 {
+    min-height: var(--sizes-10);
+}
+
+  .d_inline-flex {
+    display: inline-flex;
+}
+
+  .gap_2 {
+    gap: var(--spacing-2);
+}
+
+  .p_2_4 {
+    padding: 2 4;
+}
+
+  .bdr_sm {
+    border-radius: var(--radii-sm);
+}
+
+  .bg_green {
+    background: var(--colors-green);
+}
+
+  .c_white {
+    color: var(--colors-white);
+}
+
+  .m_5_0 {
+    margin: 5 0;
+}
+
+  .p_4_5 {
+    padding: 4 5;
+}
+
+  .bd-l_3px_solid {
+    border-left: 3px solid;
+}
+
+  .bg_mint {
+    background: var(--colors-mint);
+}
+
+  .max-w_full {
+    max-width: var(--sizes-full);
+}
+
+  .max-w_620px {
+    max-width: 620px;
+}
+
+  .w_full {
+    width: var(--sizes-full);
+}
+
+  .asp_16_\/_9 {
+    aspect-ratio: 16 / 9;
+}
+
+  .bg_\#0b1015 {
+    background: #0b1015;
+}
+
+  .grid-tc_minmax\(0\,_1fr\) {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+  .ai_start {
+    align-items: start;
+}
+
+  .top_100px {
+    top: 100px;
+}
+
   .bd-c_line {
     border-color: var(--colors-line);
+}
+
+  .ai_center {
+    align-items: center;
+}
+
+  .jc_center {
+    justify-content: center;
+}
+
+  .bd-c_green {
+    border-color: var(--colors-green);
+}
+
+  .fw_bold {
+    font-weight: var(--font-weights-bold);
+}
+
+  .ov-x_auto {
+    overflow-x: auto;
+}
+
+  @media screen and (min-width: 48rem) {
+    .md\:grid-tc_repeat\(2\,_minmax\(0\,_1fr\)\) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+}
+
+  @media screen and (min-width: 64rem) {
+    .lg\:gap_14 {
+      gap: var(--spacing-14);
+}
+    .lg\:pos_sticky {
+      position: sticky;
+}
+    .lg\:p_0_0_0_5 {
+      padding: 0 0 0 5;
+}
+    .lg\:bd-l_1px_solid {
+      border-left: 1px solid;
+}
+    .lg\:bd-t_0 {
+      border-top: 0;
+}
+    .lg\:grid-tc_minmax\(0\,_1fr\)_230px {
+      grid-template-columns: minmax(0, 1fr) 230px;
+}
 }
 }
