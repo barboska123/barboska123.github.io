@@ -27,7 +27,7 @@ pnpm run dev
 
 ## Страницы
 
-Обзор, VPS, модели облака, провайдеры, выбор платформы, безопасность, стоимость, видео и сведения о проекте.
+В проекте 9 связанных страниц: `index.html` (обзор), `vps.html` (VPS), `cloud-models.html` (модели облака), `providers.html` (AWS и Google Cloud), `choose.html` (выбор платформы), `security.html` (безопасность), `costs.html` (стоимость), `video.html` (видео) и `about.html` (о проекте).
 
 ## Сборка
 

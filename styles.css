@@ -53,6 +53,10 @@ video {
   max-width: 100%;
 }
 
+video {
+  height: auto;
+}
+
 :focus-visible {
   outline: 3px solid var(--coral);
   outline-offset: 3px;
