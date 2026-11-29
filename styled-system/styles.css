@@ -712,3 +712,38 @@
 }
 }
 }
+
+@layer utilities{
+
+  .d_grid {
+    display: grid;
+}
+
+  .gap_3 {
+    gap: var(--spacing-3);
+}
+
+  .p_6 {
+    padding: var(--spacing-6);
+}
+
+  .bg_white {
+    background: var(--colors-white);
+}
+
+  .bd_1px_solid {
+    border: 1px solid;
+}
+
+  .bdr_md {
+    border-radius: var(--radii-md);
+}
+
+  .c_ink {
+    color: var(--colors-ink);
+}
+
+  .bd-c_line {
+    border-color: var(--colors-line);
+}
+}
