@@ -1,2 +1,84 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Учебный сайт про VPS, AWS и Google Cloud Platform (GCP), созданный для практики Panda CSS."><meta name="theme-color" content="#176b55"><title>О проекте — Облако без тумана</title><link rel="stylesheet" href="styled-system/styles.css"><link rel="stylesheet" href="styles.css"></head><body><a class="skip-link" href="#main">К основному содержимому</a><div class="topline"><div class="shell"><span>VPS · ОБЛАЧНЫЕ ПЛАТФОРМЫ · ПРАКТИКА</span><span>VPS · AWS · GCP / УЧЕБНЫЙ ПРОЕКТ</span></div></div><header class="header"><div class="shell header-inner"><a class="brand" href="index.html"><span class="brand-mark">C.</span><span>Облако без тумана<small>ПОНЯТНО ОБ ИНФРАСТРУКТУРЕ</small></span></a><button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-nav">☰</button><nav class="nav" id="primary-nav" aria-label="Основная навигация"><a href="index.html">Обзор</a><a href="vps.html" data-nav="vps.html">VPS</a><a href="cloud-models.html" data-nav="cloud-models.html">Модели облака</a><a href="providers.html" data-nav="providers.html">AWS и Google Cloud</a><a href="choose.html" data-nav="choose.html">Выбор платформы</a><a href="security.html" data-nav="security.html">Безопасность</a><a href="costs.html" data-nav="costs.html">Стоимость</a><a href="video.html" data-nav="video.html">Видео</a><a href="about.html" data-nav="about.html" aria-current="page">О проекте</a></nav><a class="header-cta" href="choose.html">Выбрать платформу ↗</a></div></header><main id="main" class="page"><div class="shell"><span class="eyebrow">08 / учебный проект</span><h1 class="page-title">О проекте «Облако без тумана».</h1><p class="page-intro">Учебный сайт про VPS, AWS и Google Cloud Platform (GCP), созданный для практики Panda CSS.</p><div class="layout"><article class="content"><section class="section" data-panda-card><h2>Задача проекта</h2><p>Собрать связное введение в тему VPS и публичных облаков: объяснить базовые понятия, показать модели услуг, сравнить AWS и Google Cloud на уровне популярных сервисов и предложить маршрут выбора для небольшого проекта.</p><p>Сайт создан в рамках учебного задания по использованию CSS-фреймворков. В качестве инструмента выбран Panda CSS — CSS-in-JS система генерации стилей на этапе сборки с токенами и условными стилями.</p></section><section class="section"><h2>Пожелания и вопросы</h2><p>Форма работает только в браузере: после отправки она покажет подтверждение, но сообщение никуда не отправит.</p><form class="form" data-demo-form><label for="name">Имя<input id="name" name="name" autocomplete="name" required placeholder="Как к вам обращаться"></label><label for="email">Электронная почта<input id="email" name="email" type="email" autocomplete="email" required placeholder="name@example.com"></label><label for="topic">Тема обращения<select id="topic" name="topic"><option>Вопрос по материалам</option><option>Замечание по сайту</option><option>Предложение</option></select></label><label for="message">Сообщение<textarea id="message" name="message" required placeholder="Ваш вопрос или комментарий"></textarea></label><button class="button" type="submit">Отправить сообщение →</button><p class="form-note" role="status" aria-live="polite">Сообщение останется в этом браузере и не отправится на сервер.</p></form></section></article><aside class="sidebar"><span class="side-label">Все разделы</span><ul class="side-nav"><li><a href="vps.html">VPS</a></li><li><a href="cloud-models.html">Модели облака</a></li><li><a href="providers.html">AWS и Google Cloud</a></li><li><a href="choose.html">Выбор платформы</a></li><li><a href="security.html">Безопасность</a></li><li><a href="costs.html">Стоимость</a></li><li><a href="video.html">Видео</a></li><li><a href="about.html">О проекте</a></li></ul><div class="side-note"><strong>С чего начать</strong>Определите задачу и нагрузку. Для простого сайта часто достаточно одного VPS.</div></aside></div></div></main><footer class="footer"><div class="shell"><div class="footer-top"><div><a class="brand" href="index.html"><span class="brand-mark">C.</span><span>Облако без тумана<small>УЧЕБНЫЙ ПУТЕВОДИТЕЛЬ</small></span></a><p>Учебный проект о VPS и публичных облачных платформах.</p></div><div class="footer-links"><a href="index.html">Обзор</a><a href="vps.html">VPS</a><a href="cloud-models.html">Модели облака</a><a href="providers.html">AWS и Google Cloud</a><a href="choose.html">Выбор платформы</a><a href="security.html">Безопасность</a><a href="costs.html">Стоимость</a><a href="video.html">Видео</a><a href="about.html">О проекте</a></div></div><div class="footer-bottom"><span>© 2026 · Учебный проект</span><span>Учебный проект о VPS и публичных облаках</span></div></div></footer><script type="module" src="app.js"></script><script type="module" src="panda-demo.js"></script></body></html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный путеводитель по теме № 35 «VPS и облачные платформы (AWS, GCP)». Здесь можно пройти путь от устройства сервера до выбора платформы для своего сайта.">
+  <meta name="theme-color" content="#0a101a">
+  <title>Облако без тумана · О проекте</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+    <header class="header pos_sticky top_0 z_20 bg_paper bd-b-w_1px bd-c_line">
+      <div class="shell w_100% max-w_1240px mx_auto px_5 md:px_8 xl:px_10"><div class="bar d_flex ai_center jc_space-between gap_4 min-h_66px lg:min-h_80px">
+        <a class="brand d_inline-flex ai_center gap_2.5 fs_16px xl:fs_18px ls_-0.035em fw_800 white-space_nowrap [&amp;_svg]:c_accent" href="index.html"><svg aria-hidden="true" focusable="false" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 1.5 7.5 12 13 22.5 7.5Z M1.5 12 12 17.5 22.5 12 M1.5 16.5 12 22 22.5 16.5"/></svg>Облако без тумана</a>
+        <button type="button" class="toggle [&amp;[aria-expanded=false]_svg:last-child,_&amp;[aria-expanded=true]_svg:first-child]:d_none d_grid lg:d_none place-items_center w_44px h_44px bdr_10px bg_panel c_accent" aria-controls="primary-nav" aria-expanded="false" aria-label="Открыть меню">
+          <svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg>
+        </button>
+        <nav class="nav [&amp;.is-open]:d_flex [&amp;.is-open]:flex-d_column [&amp;.is-open]:ai_stretch [&amp;.is-open]:pos_absolute [&amp;.is-open]:top_100% [&amp;.is-open]:inset-x_0 [&amp;.is-open]:max-h_calc(100dvh_-_68px) [&amp;.is-open]:ov-y_auto [&amp;.is-open]:ovs-b_contain [&amp;.is-open]:px_6 [&amp;.is-open]:pt_2 [&amp;.is-open]:pb_5 [&amp;.is-open]:bg_panel [&amp;.is-open]:bd-b-w_1px [&amp;.is-open]:bd-c_line [&amp;.is-open_a]:flex-sh_0 [&amp;.is-open_a]:bd-b-w_1px [&amp;.is-open_a]:bd-c_line [&amp;_a[aria-current]]:lg:bx-sh_inset_0_-2px_0_currentColor d_none lg:d_flex ai_center gap_1 lg:gap_14px xl:gap_24px c_muted fs_16px lg:fs_13px xl:fs_14px fw_650 [&amp;_a]:py_3 [&amp;_a]:lg:py_2 [&amp;_a]:pos_relative [&amp;_a]:white-space_nowrap [&amp;_a:hover,_&amp;_a[aria-current]]:c_accent" id="primary-nav" aria-label="Основная навигация">
+          <a href="index.html">Обзор</a>
+<a href="vps.html">VPS</a>
+<a href="cloud-models.html">Модели</a>
+<a href="providers.html">AWS и GCP</a>
+<a href="choose.html">Выбор</a>
+<a href="security.html">Защита</a>
+<a href="costs.html">Стоимость</a>
+<a href="video.html">Видео</a>
+<a href="about.html" aria-current="page">О проекте</a>
+        </nav>
+      </div></div>
+    </header>
+  <main id="main"><div class="shell w_100% max-w_1240px mx_auto px_5 md:px_8 xl:px_10"><div class="layout d_grid ai_start grid-tc_minmax(0,_1fr) lg:grid-tc_minmax(0,_1fr)_268px xl:grid-tc_minmax(0,_1fr)_300px gap_8 lg:gap_9 xl:gap_12 pt_8 md:pt_12 pb_12 md:pb_20">
+    <article class="stack d_grid gap_8 md:gap_10 min-w_0 grid-tc_minmax(0,_1fr)" aria-labelledby="page-title">
+      <div class="section d_grid gap_4 grid-tc_minmax(0,_1fr) [&amp;_p,_&amp;_li]:c_muted [&amp;_p,_&amp;_li]:lh_1.8 [&amp;_ul]:li-t_disc [&amp;_ul]:pl_5 [&amp;_ol]:li-t_decimal [&amp;_ol]:pl_6 [&amp;_li_+_li]:mt_2.5 [&amp;_li::marker]:c_accent [&amp;_li::marker]:fw_700">
+        <p class="label d_flex ai_center gap_2.5 c_accent ls_0.1em fs_11px md:fs_12px tt_uppercase fw_700"><a href="index.html">Обзор</a> / 08 · О проекте</p>
+        <h1 class="title fs_clamp(34px,_4vw,_54px) ls_-0.04em lh_1.12 max-w_26ch" id="page-title">Облако без тумана</h1>
+        <p class="lede c_muted fs_16px lg:fs_18px lh_1.65 max-w_53ch">Учебный путеводитель по теме № 35 «VPS и облачные платформы (AWS, GCP)». Здесь можно пройти путь от устройства сервера до выбора платформы для своего сайта.</p>
+      </div>
+      <section class="section d_grid gap_4 grid-tc_minmax(0,_1fr) [&amp;_p,_&amp;_li]:c_muted [&amp;_p,_&amp;_li]:lh_1.8 [&amp;_ul]:li-t_disc [&amp;_ul]:pl_5 [&amp;_ol]:li-t_decimal [&amp;_ol]:pl_6 [&amp;_li_+_li]:mt_2.5 [&amp;_li::marker]:c_accent [&amp;_li::marker]:fw_700" aria-labelledby="guide">
+        <h2 id="guide">Как пользоваться сайтом</h2>
+        <p>Начните с <a class="link c_accent fw_700 hover:td_underline hover:tu-o_4px" href="vps.html">устройства VPS</a> или посмотрите <a class="link c_accent fw_700 hover:td_underline hover:tu-o_4px" href="video.html">короткое видео</a>. Затем сопоставьте модели услуг и найдите знакомые задачи в таблице сервисов AWS и Google Cloud.</p>
+        <p>Для собственного проекта пригодятся <a class="link c_accent fw_700 hover:td_underline hover:tu-o_4px" href="choose.html">план запуска</a> и <a class="link c_accent fw_700 hover:td_underline hover:tu-o_4px" href="costs.html#calculator">калькулятор расходов</a>. Введите условия выбранного тарифа и сравните сумму со своим бюджетом.</p>
+      </section>
+<section class="section d_grid gap_4 grid-tc_minmax(0,_1fr) [&amp;_p,_&amp;_li]:c_muted [&amp;_p,_&amp;_li]:lh_1.8 [&amp;_ul]:li-t_disc [&amp;_ul]:pl_5 [&amp;_ol]:li-t_decimal [&amp;_ol]:pl_6 [&amp;_li_+_li]:mt_2.5 [&amp;_li::marker]:c_accent [&amp;_li::marker]:fw_700" aria-labelledby="project">
+        <h2 id="project">Как устроен проект</h2>
+        <p>Все девять страниц собраны из общего шаблона на HTML5. Panda CSS формирует стили и адаптивные классы при сборке, а JavaScript отвечает за мобильное меню и расчёт расходов. Файлы сайта опубликованы через GitHub Pages.</p>
+      <p><a class="link c_accent fw_700 hover:td_underline hover:tu-o_4px" href="https://github.com/barboska123/barboska123.github.io">Исходный код и инструкция по запуску</a></p>
+      </section>
+<section class="section d_grid gap_4 grid-tc_minmax(0,_1fr) [&amp;_p,_&amp;_li]:c_muted [&amp;_p,_&amp;_li]:lh_1.8 [&amp;_ul]:li-t_disc [&amp;_ul]:pl_5 [&amp;_ol]:li-t_decimal [&amp;_ol]:pl_6 [&amp;_li_+_li]:mt_2.5 [&amp;_li::marker]:c_accent [&amp;_li::marker]:fw_700" aria-labelledby="contact">
+        <h2 id="contact">Связь с автором</h2>
+        <div class="profile d_grid gap_6 ai_center grid-tc_minmax(0,_1fr) md:grid-tc_200px_1fr [&amp;_img]:bdr_14px [&amp;_img]:w_full [&amp;_img]:max-h_300px [&amp;_img]:obj-f_cover">
+        <img src="assets/operator-480.webp" srcset="assets/operator-480.webp 480w, assets/operator-960.webp 960w" sizes="(min-width: 768px) 200px, calc(100vw - 40px)" width="480" height="640" loading="lazy" alt="Кот положил лапу на ноутбук с открытым редактором кода" title="Дежурный администратор проекта">
+        <div class="section d_grid gap_4 grid-tc_minmax(0,_1fr) [&amp;_p,_&amp;_li]:c_muted [&amp;_p,_&amp;_li]:lh_1.8 [&amp;_ul]:li-t_disc [&amp;_ul]:pl_5 [&amp;_ol]:li-t_decimal [&amp;_ol]:pl_6 [&amp;_li_+_li]:mt_2.5 [&amp;_li::marker]:c_accent [&amp;_li::marker]:fw_700"><h3>Дежурный администратор</h3><p>За ноутбуком иногда дежурит кот. За содержание сайта отвечает автор проекта <a class="link c_accent fw_700 hover:td_underline hover:tu-o_4px" href="https://github.com/barboska123">@barboska123</a>.</p>
+        <p>Нашли неточность? Укажите название раздела и предложите исправление в <a class="link c_accent fw_700 hover:td_underline hover:tu-o_4px" href="https://github.com/barboska123/barboska123.github.io/issues">обсуждении на GitHub</a>.</p></div>
+      </div>
+      </section>
+      <div><a class="button d_inline-flex gap_2.5 ai_center jc_center bg_accent c_accentInk px_4 lg:px_5 min-h_48px fw_800 fs_14px bdr_10px hover:bg_hoverMint" href="vps.html">VPS <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></div>
+    </article>
+    <aside class="sidebar lg:max-h_calc(100vh_-_128px) lg:ov-y_auto d_grid gap_5 pos_static lg:pos_sticky top_105px min-w_0" aria-label="Дополнительная навигация">
+    <div class="panel pl_4 md:pl_6 bd-l-w_2px bd-c_line d_grid gap_4 [&amp;_h2]:fs_20px [&amp;_p]:fs_15px [&amp;_p]:c_muted">
+      <h2>На этой странице</h2>
+      <ul class="links d_grid fw_600 fs_14px [&amp;_li_+_li]:bd-t-w_1px [&amp;_li_+_li]:bd-c_line [&amp;_a]:d_flex [&amp;_a]:ai_center [&amp;_a]:jc_space-between [&amp;_a]:gap_3 [&amp;_a]:py_3 [&amp;_a]:c_muted [&amp;_a:hover]:c_accent"><li><a href="#guide">Как пользоваться сайтом <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></li>
+<li><a href="#project">Как устроен проект <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></li>
+<li><a href="#contact">Связь с автором <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></li></ul>
+    </div>
+    <div class="panel pl_4 md:pl_6 bd-l-w_2px bd-c_line d_grid gap_4 [&amp;_h2]:fs_20px [&amp;_p]:fs_15px [&amp;_p]:c_muted">
+      <span class="label d_flex ai_center gap_2.5 c_accent ls_0.1em fs_11px md:fs_12px tt_uppercase fw_700"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16q2 0 2 2v4q0 2-2 2H4q-2 0-2-2V5q0-2 2-2Zm0 10h16q2 0 2 2v4q0 2-2 2H4q-2 0-2-2v-4q0-2 2-2ZM6 7h.5M6 17h.5M11 7h7m-7 10h7"/></svg> Читайте дальше</span>
+      <h2>Как устроен VPS</h2><p>Виртуализация, ресурсы сервера и задачи владельца.</p>
+      <a class="link c_accent fw_700 hover:td_underline hover:tu-o_4px" href="vps.html">Перейти к разделу →</a>
+    </div>
+  </aside>
+  </div></div></main>
+  <footer class="footer py_8 bd-t-w_1px bd-c_line c_muted fs_14px">
+  <div class="shell w_100% max-w_1240px mx_auto px_5 md:px_8 xl:px_10"><div class="footerRow d_flex ai_start md:ai_center jc_space-between flex-d_column md:flex-d_row gap_5 flex-wrap_wrap [&amp;_a:hover]:c_accent">
+    <span>© 2026 Облако без тумана</span>
+    <a href="https://github.com/barboska123" rel="author">Связь с автором · @barboska123</a>
+    <a href="about.html">О проекте</a>
+    <a href="https://github.com/barboska123/barboska123.github.io">Исходный код ↗</a>
+  </div></div>
+</footer>
+</body>
+</html>

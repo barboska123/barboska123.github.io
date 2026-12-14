@@ -1,2 +1,3 @@
 import { defineConfig } from 'vite'
-export default defineConfig({ root: 'dist', server: { host: '0.0.0.0' } })
+
+export default defineConfig({ root: 'dist', appType: 'mpa' })

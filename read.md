@@ -6,5 +6,5 @@
 - **Группа:** 835
 - **Тема проекта:** VPS и облачные платформы (AWS, Google Cloud)
 - **CSS-фреймворк:** Panda CSS
-- **Сайт:** https://barboska123.github.io/DimacssPeredelka/index.html
-- **Репозиторий:** https://github.com/barboska123/DimacssPeredelka
+- **Сайт:** https://barboska123.github.io/
+- **Репозиторий:** https://github.com/barboska123/barboska123.github.io
